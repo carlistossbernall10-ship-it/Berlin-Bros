@@ -51,18 +51,16 @@
   <!-- ===================================================================== -->
   <header id="main-navbar" class="fixed top-0 inset-x-0 z-40 transition-all duration-300 border-b border-white/15 bg-gradient-to-b from-black/75 via-black/35 to-transparent text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 h-20 flex items-center justify-between gap-4">
-      <!-- Marca / Logotipo -->
+      <!-- Marca / Logotipo con la imagen real -->
       <a href="#inicio" class="flex items-center gap-3 group min-w-0">
-        <div id="nav-logo-badge" class="w-11 h-11 rounded-full border-2 border-[#EAB308] bg-[#141210] text-[#EAB308] flex items-center justify-center shrink-0 transition-colors overflow-hidden">
-          <!-- Si tienes logo.png, descomenta la siguiente línea y borra el span -->
-          <!-- <img src="logo.png" alt="Berlin Bros Alicante" class="w-full h-full object-cover" /> -->
-          <span class="font-extrabold text-sm tracking-tighter leading-none">BB</span>
+        <div id="nav-logo-badge" class="w-12 h-12 rounded-full border-2 border-[#EAB308] bg-[#141210] flex items-center justify-center shrink-0 transition-all overflow-hidden p-0.5">
+          <img src="logo.png" alt="Berlin Bros Alicante" class="w-full h-full object-cover rounded-full" />
         </div>
         <div class="min-w-0">
           <span class="font-extrabold text-lg sm:text-xl tracking-[0.14em] uppercase block leading-none">
             BERLIN BROS
           </span>
-          <span id="nav-sub" class="text-[10px] tracking-[0.2em] uppercase opacity-85 block mt-1 truncate">
+          <span id="nav-sub" class="text-[10px] tracking-[0.2em] uppercase text-[#EAB308] block mt-1 truncate">
             Pizzería · Döner · Burgers · Sports Bar
           </span>
         </div>
@@ -178,7 +176,7 @@
   <!-- ===================================================================== -->
   <section class="relative h-[320px] sm:h-[380px] flex items-center overflow-hidden bg-[#141210] text-white">
     <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=80" alt="Ambiente Sports Bar Berlin Bros"
-      class="absolute inset-0 w-full h-full object-cover opacity-45" />
+      class="w-full h-full object-cover opacity-45" />
     <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
     <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-8 lg:px-12">
       <div class="max-w-lg space-y-2">
@@ -551,7 +549,6 @@
     let lastOrderConfirmation = null;
     let orderCustomer = { name: '', phone: '', pickupTime: 'En 20 min', notes: '' };
 
-    // Efecto navbar al hacer scroll
     window.addEventListener('scroll', () => {
       const nav = document.getElementById('main-navbar');
       if (!nav) return;
